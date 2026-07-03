@@ -1,0 +1,267 @@
+[
+  {
+    "id": "wf_01",
+    "type": "wild_fact",
+    "body_text": "The sun rises in the west on Venus — because a day there lasts longer than its entire year. If you moved there, you'd need a new word for 'tomorrow'.",
+    "source_line": "Source: NASA",
+    "unsplash_search": "venus planet space"
+  },
+  {
+    "id": "wf_02",
+    "type": "wild_fact",
+    "body_text": "You could crack open an Egyptian tomb right now, eat the 3,000-year-old honey inside, and it would taste fine. Honey is the only food that literally cannot rot.",
+    "source_line": "Source: Smithsonian Magazine",
+    "unsplash_search": "ancient egypt artifacts gold"
+  },
+  {
+    "id": "wf_03",
+    "type": "wild_fact",
+    "body_text": "Your body replaces most of its cells every 7–10 years. The you reading this is mostly not the you who started reading this sentence.",
+    "source_line": "Source: Cell Biology Journal",
+    "unsplash_search": "cells microscope biology abstract"
+  },
+  {
+    "id": "wf_04",
+    "type": "wild_fact",
+    "body_text": "Cleopatra lived closer in time to the Moon landing than to the construction of the Great Pyramid. Ancient Egypt was ancient even to the ancients.",
+    "source_line": "Source: The Atlantic",
+    "unsplash_search": "great pyramid giza egypt"
+  },
+  {
+    "id": "wf_05",
+    "type": "wild_fact",
+    "body_text": "There are more possible games of chess than atoms in the observable universe. Every match played in history is a path no one has ever walked before.",
+    "source_line": "Source: Shannon's Chess Calculation, 1950",
+    "unsplash_search": "chess pieces dramatic lighting"
+  },
+  {
+    "id": "wf_06",
+    "type": "wild_fact",
+    "body_text": "The shortest war in history lasted 38 minutes. Britain vs Zanzibar, 1896. Zanzibar surrendered before Britain had finished its morning tea.",
+    "source_line": "Source: Guinness World Records",
+    "unsplash_search": "colonial harbour historical ships"
+  },
+  {
+    "id": "wf_07",
+    "type": "wild_fact",
+    "body_text": "When you look at the Andromeda galaxy with your naked eye, you're seeing light that left it 2.5 million years ago. Your eye is a time machine.",
+    "source_line": "Source: NASA / ESA",
+    "unsplash_search": "andromeda galaxy night sky stars"
+  },
+  {
+    "id": "wf_08",
+    "type": "wild_fact",
+    "body_text": "Oxford University started teaching before the Aztec Empire existed. Some institutions are so old they predate entire civilisations.",
+    "source_line": "Source: University of Oxford",
+    "unsplash_search": "oxford university ancient stone architecture"
+  },
+  {
+    "id": "wf_09",
+    "type": "wild_fact",
+    "body_text": "Humans are bioluminescent. We literally glow — just at a level 1,000 times too faint for our own eyes to see. You have been glowing your entire life.",
+    "source_line": "Source: Tohoku Institute of Technology, 2009",
+    "unsplash_search": "bioluminescence ocean glow blue"
+  },
+  {
+    "id": "wf_10",
+    "type": "wild_fact",
+    "body_text": "There is a colour your eye can see that cannot be reproduced on any screen or printed page. It's called stygian blue and it only exists in your brain.",
+    "source_line": "Source: Vision Science Journal",
+    "unsplash_search": "deep blue abstract light"
+  },
+  {
+    "id": "dk_01",
+    "type": "did_you_know",
+    "body_text": "Sharks are older than trees. They've been swimming for 450 million years — trees only appeared 350 million years ago. The ocean had apex predators before land had forests.",
+    "source_line": "Source: Natural History Museum",
+    "unsplash_search": "great white shark underwater ocean"
+  },
+  {
+    "id": "dk_02",
+    "type": "did_you_know",
+    "body_text": "Finland has more saunas than cars. It's not a luxury there — it's where serious conversations happen, deals get made, and feelings get processed.",
+    "source_line": "Source: Visit Finland",
+    "unsplash_search": "finland sauna lake wooden"
+  },
+  {
+    "id": "dk_03",
+    "type": "did_you_know",
+    "body_text": "The smell of rain has a name — petrichor. It's caused by a chemical released by soil bacteria when moisture hits dry earth. You've been smelling bacteria your whole life and loving it.",
+    "source_line": "Source: Nature Journal, 1964",
+    "unsplash_search": "rain falling on dry cracked earth"
+  },
+  {
+    "id": "dk_04",
+    "type": "did_you_know",
+    "body_text": "Humans are the only animals that run long distances for fun. Every other species either runs from something or toward something. We invented a third option.",
+    "source_line": "Source: Harvard Human Evolutionary Biology",
+    "unsplash_search": "runner road golden hour"
+  },
+  {
+    "id": "dk_05",
+    "type": "did_you_know",
+    "body_text": "The word 'salary' comes from salt. Roman soldiers were paid in salt — it was that valuable. Every time you complain about your pay, you're echoing 2,000 years of the same frustration.",
+    "source_line": "Source: Oxford Latin Dictionary",
+    "unsplash_search": "salt flats white landscape"
+  },
+  {
+    "id": "dk_06",
+    "type": "did_you_know",
+    "body_text": "Nintendo was founded in 1889. Before video games, it sold playing cards. It has survived two world wars, multiple economic collapses, and still makes things people love.",
+    "source_line": "Source: Nintendo Corporate History",
+    "unsplash_search": "vintage japanese playing cards"
+  },
+  {
+    "id": "dk_07",
+    "type": "did_you_know",
+    "body_text": "Crows hold funerals. When one dies, others gather around the body in silence. Scientists think they're learning — figuring out what killed it. Grief as survival strategy.",
+    "source_line": "Source: University of Washington Study, 2015",
+    "unsplash_search": "crow black bird dark branch"
+  },
+  {
+    "id": "dk_08",
+    "type": "did_you_know",
+    "body_text": "The inventor of the Pringles can is buried in one. Fredric Baur was so proud of it that his ashes were placed inside a Pringles tube per his request.",
+    "source_line": "Source: Time Magazine, 2008",
+    "unsplash_search": "red cylinder packaging close up"
+  },
+  {
+    "id": "dk_09",
+    "type": "did_you_know",
+    "body_text": "The word 'goodbye' is a contraction of 'God be with you.' Every casual goodbye you've ever said was once a full prayer.",
+    "source_line": "Source: Oxford English Dictionary",
+    "unsplash_search": "person waving goodbye silhouette"
+  },
+  {
+    "id": "dk_10",
+    "type": "did_you_know",
+    "body_text": "In Switzerland, it is illegal to own just one guinea pig. They get lonely. The Swiss decided loneliness in animals was serious enough to legislate against.",
+    "source_line": "Source: Swiss Animal Protection Act",
+    "unsplash_search": "guinea pig cute close up"
+  },
+  {
+    "id": "ht_01",
+    "type": "hot_take",
+    "body_text": "Being busy is not the same as being alive. Most people spend their 30s optimising a life they never consciously chose.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_02",
+    "type": "hot_take",
+    "body_text": "The fact that you need a 'work-life balance' suggests the work half of that equation has already won.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_03",
+    "type": "hot_take",
+    "body_text": "Most advice is autobiography. When someone tells you what to do, they're mostly telling you who they are.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_04",
+    "type": "hot_take",
+    "body_text": "We've confused being reachable with being responsible. Your phone doesn't make you more available — it makes you less present.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_05",
+    "type": "hot_take",
+    "body_text": "Comparison is just theft. Every time you measure yourself against someone else's highlight reel, you're stealing from your own story.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_06",
+    "type": "hot_take",
+    "body_text": "The people who seem most certain are usually the least curious. Confidence and certainty are not the same thing — one is attractive, the other is a red flag.",
+    "source_line": ""
+  },
+  {
+    "id": "ht_07",
+    "type": "hot_take",
+    "body_text": "Nobody actually has it figured out. Some people are just more comfortable with not knowing — and that comfort looks, from the outside, exactly like confidence.",
+    "source_line": ""
+  },
+  {
+    "id": "swt_01",
+    "type": "sit_with_this",
+    "body_text": "What would you do differently if you knew no one was watching — and no one would ever find out?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_02",
+    "type": "sit_with_this",
+    "body_text": "Which relationships in your life require you to perform a version of yourself you don't fully recognise?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_03",
+    "type": "sit_with_this",
+    "body_text": "The version of yourself from five years ago — are they proud of where you ended up, or confused?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_04",
+    "type": "sit_with_this",
+    "body_text": "What are you waiting for permission to start?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_05",
+    "type": "sit_with_this",
+    "body_text": "Most of what you're anxious about right now won't make it into the story you tell about this year. What will?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_06",
+    "type": "sit_with_this",
+    "body_text": "If your closest friend described you to a stranger, what would they say first? Is that who you're trying to be?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_07",
+    "type": "sit_with_this",
+    "body_text": "What's something you keep almost doing? What would happen if you just did it?",
+    "source_line": ""
+  },
+  {
+    "id": "swt_08",
+    "type": "sit_with_this",
+    "body_text": "The things you own — do they reflect who you are, or who you were trying to become when you bought them?",
+    "source_line": ""
+  },
+  {
+    "id": "ph_01",
+    "type": "photograph",
+    "body_text": "Not stars. Larvae. Every glowing dot on that ceiling is a sticky thread trap set by a hungry glowworm.",
+    "source_line": "Waitomo Glowworm Caves, New Zealand",
+    "unsplash_search": "Waitomo Glowworm Caves"
+  },
+  {
+    "id": "ph_02",
+    "type": "photograph",
+    "body_text": "A gas crater in Turkmenistan has burned continuously since 1971, when engineers lit it to stop a methane leak and simply never came back.",
+    "source_line": "Darvaza Gas Crater, Turkmenistan",
+    "unsplash_search": "Darvaza gas crater fire"
+  },
+  {
+    "id": "ph_03",
+    "type": "photograph",
+    "body_text": "The Dragon Blood Tree grows only on this island. Its umbrella canopy evolved to harvest fog — one of the most isolated ecosystems on earth.",
+    "source_line": "Socotra Island, Yemen",
+    "unsplash_search": "Dragon Blood Tree Socotra"
+  },
+  {
+    "id": "ph_04",
+    "type": "photograph",
+    "body_text": "Every winter, for anyone willing to stand in the cold, the sky does this for free.",
+    "source_line": "Aurora Borealis, Tromsø, Norway",
+    "unsplash_search": "aurora borealis Norway"
+  },
+  {
+    "id": "ph_05",
+    "type": "photograph",
+    "body_text": "Salar de Uyuni becomes the world's largest mirror after rain. The sky doesn't just appear above you — it appears below you too.",
+    "source_line": "Salar de Uyuni, Bolivia",
+    "unsplash_search": "Salar de Uyuni mirror reflection"
+  }
+]
